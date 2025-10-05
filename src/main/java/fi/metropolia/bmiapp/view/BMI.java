@@ -1,0 +1,24 @@
+package fi.metropolia.bmiapp.view;
+
+import javafx.application.Application;
+import javafx.scene.Scene;
+import javafx.scene.Parent;
+import javafx.stage.Stage;
+import javafx.fxml.FXMLLoader;
+
+public class BMI extends Application {
+
+    @Override
+    public void start(Stage stage) throws Exception {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/bmi_view.fxml"));
+        Parent root = fxmlLoader.load();
+
+        stage.setTitle("BMI Calculator");
+        stage.setScene(new Scene(root, 600, 400));
+        stage.show();
+    }
+
+    public static void main(String[] args) {
+        launch(args);
+    }
+}
